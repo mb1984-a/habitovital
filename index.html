@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HabitoVital: registra y sigue tus hábitos diarios.">
+  <title>HabitoVital</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <a href="#inicio" class="marca">
+      <img src="assets/logo.svg" alt="Logotipo de HabitoVital" width="40" height="40">
+      <span>HabitoVital</span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="#inicio" class="enlace-nav">Inicio</a></li>
+        <li><a href="#habitos" class="enlace-nav">Hábitos</a></li>
+        <li><a href="#progreso" class="enlace-nav">Progreso</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="btn-tema" class="btn-tema" aria-pressed="false">Modo oscuro</button>
+  </header>
+
+  <main id="inicio" class="contenido">
+    <section class="tarjeta frase" aria-labelledby="titulo-frase">
+      <h2 id="titulo-frase">Frase del día</h2>
+      <p id="frase" aria-live="polite">Cargando frase...</p>
+    </section>
+
+    <div class="rejilla">
+      <section class="tarjeta" id="nuevo" aria-labelledby="titulo-nuevo">
+        <h2 id="titulo-nuevo">Nuevo hábito</h2>
+        <form id="form-habito" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre del hábito</label>
+            <input type="text" id="nombre" name="nombre" maxlength="60" aria-describedby="error-nombre">
+            <span id="error-nombre" class="error" aria-live="polite"></span>
+          </div>
+          <div class="campo">
+            <label for="categoria">Categoría</label>
+            <select id="categoria" name="categoria" aria-describedby="error-categoria">
+              <option value="">Selecciona una categoría</option>
+              <option value="salud">Salud</option>
+              <option value="estudio">Estudio</option>
+              <option value="hogar">Hogar</option>
+              <option value="ocio">Ocio</option>
+            </select>
+            <span id="error-categoria" class="error" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn-principal">Añadir hábito</button>
+        </form>
+      </section>
+
+      <section class="tarjeta" id="habitos" aria-labelledby="titulo-habitos">
+        <h2 id="titulo-habitos">Mis hábitos</h2>
+        <div class="campo">
+          <label for="buscador">Buscar hábito</label>
+          <input
