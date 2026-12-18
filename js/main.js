@@ -19,6 +19,8 @@ const cuerpoProgreso = document.getElementById("cuerpo-progreso");
 const btnTema = document.getElementById("btn-tema");
 const inputObjetivo = document.getElementById("objetivo");
 const errorObjetivo = document.getElementById("error-objetivo");
+const selectRecurrencia = document.getElementById("recurrencia");
+const errorRecurrencia = document.getElementById("error-recurrencia");
 const frase = document.getElementById("frase");
 
 function cargarHabitos() {
@@ -50,8 +52,11 @@ function validarCampos() {
     ? "Introduce un número de días entre 1 y 7."
     : "";
   mostrarError(inputObjetivo, errorObjetivo, errObjetivo);
+  const errRecurrencia = selectRecurrencia.value === "" ? "Selecciona una recurrencia." : "";
+mostrarError(selectRecurrencia, errorRecurrencia, errRecurrencia);
 
-  return errNombre === "" && errCategoria === "" && errObjetivo === "";
+
+ return errNombre === "" && errCategoria === "" && errObjetivo === "" && errRecurrencia === "";
 }
 
 /* Renderizado de la lista, filtrada por el buscador */
@@ -113,7 +118,7 @@ habitos.push({
   id: Date.now(),
   nombre: inputNombre.value.trim(),
   categoria: selectCategoria.value,
-  objetivoSemanal: Number(inputObjetivo.value),
+  recurrencia: selectRecurrencia.value,
   completado: false
 });
   guardarHabitos();

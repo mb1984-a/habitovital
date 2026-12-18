@@ -52,10 +52,17 @@
             <span id="error-categoria" class="error" aria-live="polite"></span>
           </div>
           <div class="campo">
-  <label for="objetivo">Objetivo semanal (días)</label>
-  <input type="number" id="objetivo" name="objetivo" min="1" max="7" step="1" aria-describedby="error-objetivo">
-  <span id="error-objetivo" class="error" aria-live="polite"></span>
+  <label for="recurrencia">Recurrencia</label>
+  <select id="recurrencia" name="recurrencia" aria-describedby="error-recurrencia">
+    <option value="">Selecciona una recurrencia</option>
+    <option value="diaria">Diaria</option>
+    <option value="laborables">Días laborables</option>
+    <option value="fin-de-semana">Fin de semana</option>
+    <option value="semanal">Semanal</option>
+  </select>
+  <span id="error-recurrencia" class="error" aria-live="polite"></span>
 </div>
+
 
           <button type="submit" class="btn-principal">Añadir hábito</button>
         </form>
