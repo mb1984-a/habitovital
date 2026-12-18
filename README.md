@@ -32,7 +32,7 @@ La página se organiza en cabecera con navegación, un bloque principal con el f
 
 ### Secciones e interacciones
 
-- **Cabecera y navegación:** muestra el logotipo y los enlaces a las secciones. La sección activa aparece resaltada. [CS01]
+- **Cabecera y navegación:** muestra el logotipo y los enlaces a las secciones. La sección activa aparece resaltada. !assets/capturas/cabecera.png
 - **Formulario de alta:** permite añadir un hábito con nombre y categoría (menú desplegable). Valida los campos en tiempo real y no acepta hábitos vacíos. [CS02]
 - **Buscador:** filtra la lista de hábitos mientras se escribe, sin recargar la página. [CS03]
 - **Lista de hábitos:** cada hábito puede marcarse como completado o eliminarse. [CS04]
