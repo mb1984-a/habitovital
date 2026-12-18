@@ -23,8 +23,8 @@ Aplicación web interactiva para registrar y seguir hábitos diarios, con una fr
 
 ### Bocetos
 
-- Boceto móvil (Mobile-First): `assets/boceto-mobile.svg`
-- Boceto escritorio: `assets/boceto-escritorio.svg`
+- Boceto móvil (Mobile-First): `assets/boceto-mobile.jpg`
+- Boceto escritorio: `assets/boceto-escritorio.jpg`
 
 ## 2. Descripción del funcionamiento
 
