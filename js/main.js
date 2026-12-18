@@ -17,6 +17,8 @@ const relleno = document.getElementById("relleno");
 const btnColapsar = document.getElementById("btn-colapsar");
 const cuerpoProgreso = document.getElementById("cuerpo-progreso");
 const btnTema = document.getElementById("btn-tema");
+const inputObjetivo = document.getElementById("objetivo");
+const errorObjetivo = document.getElementById("error-objetivo");
 const frase = document.getElementById("frase");
 
 function cargarHabitos() {
@@ -42,16 +44,14 @@ function validarCampos() {
   const errCategoria = selectCategoria.value === "" ? "Selecciona una categoría." : "";
   mostrarError(inputNombre, errorNombre, errNombre);
   mostrarError(selectCategoria, errorCategoria, errCategoria);
+
   const objetivo = Number(inputObjetivo.value);
-if (!Number.isInteger(objetivo) || objetivo < 1 || objetivo > 7) {
-  errorObjetivo.textContent = "Introduce un número de días entre 1 y 7.";
-  inputObjetivo.setAttribute("aria-invalid", "true");
-  valido = false;
-} else {
-  errorObjetivo.textContent = "";
-  inputObjetivo.removeAttribute("aria-invalid");
-}
-  return errNombre === "" && errCategoria === "";
+  const errObjetivo = (!Number.isInteger(objetivo) || objetivo < 1 || objetivo > 7)
+    ? "Introduce un número de días entre 1 y 7."
+    : "";
+  mostrarError(inputObjetivo, errorObjetivo, errObjetivo);
+
+  return errNombre === "" && errCategoria === "" && errObjetivo === "";
 }
 
 /* Renderizado de la lista, filtrada por el buscador */
