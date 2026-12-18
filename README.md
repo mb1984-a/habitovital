@@ -32,16 +32,37 @@ La página se organiza en cabecera con navegación, un bloque principal con el f
 
 ### Secciones e interacciones
 
-- **Cabecera y navegación:** muestra el logotipo y los enlaces a las secciones. La sección activa aparece resaltada. !assets/capturas/cabecera.png
-- **Formulario de alta:** permite añadir un hábito con nombre y categoría (menú desplegable). Valida los campos en tiempo real y no acepta hábitos vacíos. [CS02]
-- **Buscador:** filtra la lista de hábitos mientras se escribe, sin recargar la página. [CS03]
-- **Lista de hábitos:** cada hábito puede marcarse como completado o eliminarse. [CS04]
-- **Panel de progreso:** muestra el número de hábitos completados sobre el total. [CS05]
-- **Frase motivacional:** se carga desde la API. Mientras espera la respuesta aparece un mensaje de carga y, si falla la conexión, un aviso de error. [CS06]
-- **Colapsar panel:** un botón permite plegar y desplegar el panel de progreso. [CS07]
-- **Modo oscuro:** un conmutador cambia el tema claro/oscuro y recuerda la elección. [CS08]
-- **Vista móvil:** capturas en un ancho de pantalla pequeño. [CS09]
-- **Vista escritorio:** capturas en un ancho de pantalla grande. [CS10]
+- **Cabecera y navegación:** muestra el logotipo y los enlaces a las secciones. La sección activa aparece resaltada.
+
+![Cabecera y menú de navegación](assets/capturas/cabecera.png)
+
+- **Formulario de alta:** permite añadir un hábito con nombre, categoría (menú desplegable) y recurrencia (menú desplegable). Valida los campos en tiempo real y no acepta hábitos vacíos.
+
+![Formulario de alta con validación](assets/capturas/formularioerror.png)
+
+- **Buscador:** filtra la lista de hábitos mientras se escribe, sin recargar la página.
+
+![Buscador filtrando hábitos](assets/capturas/filtro.png)
+
+- **Lista de hábitos:** cada hábito puede marcarse como completado o eliminarse.
+
+![Lista de hábitos](assets/capturas/lista.png)
+![Hábito completado](assets/capturas/completado.png)
+![Hábito eliminado](assets/capturas/eliminado.png)
+
+- **Panel de progreso:** muestra el número de hábitos completados sobre el total.
+
+![Panel de progreso](assets/capturas/progreso.png)
+
+- **Frase motivacional:** se carga desde la API. Mientras espera la respuesta aparece un mensaje de carga y, si falla la conexión, un aviso de error.
+
+![Frase del día](assets/capturas/frase.png)
+
+- **Colapsar panel:** un botón permite plegar y desplegar el panel de progreso.
+
+- **Modo oscuro:** un conmutador cambia el tema claro/oscuro y recuerda la elección.
+
+![Modo oscuro activado](assets/capturas/oscuro.png)
 
 ## 3. Tecnologías
 
