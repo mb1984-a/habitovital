@@ -59,4 +59,27 @@
         <h2 id="titulo-habitos">Mis hábitos</h2>
         <div class="campo">
           <label for="buscador">Buscar hábito</label>
-          <input
+          <input type="search" id="buscador" placeholder="Escribe para filtrar...">
+        </div>
+        <ul id="lista-habitos" class="lista"></ul>
+        <p id="sin-resultados" class="vacio" hidden>No hay hábitos que coincidan.</p>
+      </section>
+
+      <aside class="tarjeta" id="progreso" aria-labelledby="titulo-progreso">
+        <div class="cabecera-panel">
+          <h2 id="titulo-progreso">Progreso</h2>
+          <button type="button" id="btn-colapsar" class="btn-secundario" aria-expanded="true" aria-controls="cuerpo-progreso">Ocultar</button>
+        </div>
+        <div id="cuerpo-progreso">
+          <p id="texto-progreso">0 / 0 completados</p>
+          <div class="barra" aria-hidden="true"><div id="relleno" class="relleno"></div></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>© HabitoVital</p>
+  </footer>
+</body>
+</html>
