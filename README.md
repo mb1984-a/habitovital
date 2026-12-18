@@ -70,3 +70,7 @@ habitovital/
 ## 5. Ejecución en local
 
 Abre `index.html` en el navegador. No necesita instalación ni dependencias.
+
+## 6. Declaración transparente de IA
+
+Para este proyecto he utilizado [herramientas de IA, por ejemplo: Claude]. Las he usado para: [tareas concretas, por ejemplo: proponer el logotipo, resolver dudas sobre la configuración de Git y revisar el código de la llamada a la API]. El código y las decisiones de diseño son mías y las he revisado y comprendido antes de entregarlas.
