@@ -2,7 +2,7 @@
 
 Aplicación web interactiva para registrar y seguir hábitos diarios, con una frase motivacional diaria obtenida desde una API externa.
 
-!(assets/logo.svg)
+[Logotipo de HabitoVital](assets/logo.svg)
 
 ## 1. Planificación del proyecto
 
