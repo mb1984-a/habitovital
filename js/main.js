@@ -42,6 +42,15 @@ function validarCampos() {
   const errCategoria = selectCategoria.value === "" ? "Selecciona una categoría." : "";
   mostrarError(inputNombre, errorNombre, errNombre);
   mostrarError(selectCategoria, errorCategoria, errCategoria);
+  const objetivo = Number(inputObjetivo.value);
+if (!Number.isInteger(objetivo) || objetivo < 1 || objetivo > 7) {
+  errorObjetivo.textContent = "Introduce un número de días entre 1 y 7.";
+  inputObjetivo.setAttribute("aria-invalid", "true");
+  valido = false;
+} else {
+  errorObjetivo.textContent = "";
+  inputObjetivo.removeAttribute("aria-invalid");
+}
   return errNombre === "" && errCategoria === "";
 }
 
@@ -100,12 +109,13 @@ form.addEventListener("submit", e => {
   e.preventDefault();
   if (!validarCampos()) return;
 
-  habitos.push({
-    id: Date.now(),
-    nombre: inputNombre.value.trim(),
-    categoria: selectCategoria.value,
-    completado: false
-  });
+habitos.push({
+  id: Date.now(),
+  nombre: inputNombre.value.trim(),
+  categoria: selectCategoria.value,
+  objetivoSemanal: Number(inputObjetivo.value),
+  completado: false
+});
   guardarHabitos();
   form.reset();
   validarCampos();
