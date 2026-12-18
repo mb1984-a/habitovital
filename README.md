@@ -2,7 +2,7 @@
 
 Aplicación web interactiva para registrar y seguir hábitos diarios, con una frase motivacional diaria obtenida desde una API externa.
 
-[Logotipo de HabitoVital](assets/logo.svg)
+![Logotipo de HabitoVital](assets/logo.svg)
 
 ## 1. Planificación del proyecto
 
@@ -13,12 +13,12 @@ Aplicación web interactiva para registrar y seguir hábitos diarios, con una fr
 | **Target** | Personas de 18 a 40 años que quieren mejorar su rutina diaria. |
 | **Alcance** | Global. Aplicación web accesible desde cualquier lugar. |
 | **Nombre del sitio** | HabitoVital |
-| **Logo del sitio** | `assets/logo.svg` |
+| **Logo del sitio** | assets/logo.svg |
 | **Paleta de colores** | Primario: Teal `#009688`. Secundario: Amber `#FFC107`. |
 | **API externa** | DummyJSON (frases aleatorias). URL: `https://dummyjson.com/quotes/random` |
 | **Tipografía principal** | Montserrat. H1: 2rem, H2: 1.5rem, H3: 1.125rem. |
 | **Tipografía secundaria** | Open Sans. Párrafos: 1rem (16px). |
-| **Repositorio GitHub** | https://github.com/users/mb1984-a/projects/1 |
+| **Repositorio GitHub** | https://github.com/mb1984-a/habitovital |
 | **Despliegue Vercel** | https://habitovital.vercel.app/ |
 
 ### Bocetos

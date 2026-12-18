@@ -17,8 +17,6 @@ const relleno = document.getElementById("relleno");
 const btnColapsar = document.getElementById("btn-colapsar");
 const cuerpoProgreso = document.getElementById("cuerpo-progreso");
 const btnTema = document.getElementById("btn-tema");
-const inputObjetivo = document.getElementById("objetivo");
-const errorObjetivo = document.getElementById("error-objetivo");
 const selectRecurrencia = document.getElementById("recurrencia");
 const errorRecurrencia = document.getElementById("error-recurrencia");
 const frase = document.getElementById("frase");
@@ -47,16 +45,11 @@ function validarCampos() {
   mostrarError(inputNombre, errorNombre, errNombre);
   mostrarError(selectCategoria, errorCategoria, errCategoria);
 
-  const objetivo = Number(inputObjetivo.value);
-  const errObjetivo = (!Number.isInteger(objetivo) || objetivo < 1 || objetivo > 7)
-    ? "Introduce un número de días entre 1 y 7."
-    : "";
-  mostrarError(inputObjetivo, errorObjetivo, errObjetivo);
   const errRecurrencia = selectRecurrencia.value === "" ? "Selecciona una recurrencia." : "";
 mostrarError(selectRecurrencia, errorRecurrencia, errRecurrencia);
 
 
- return errNombre === "" && errCategoria === "" && errObjetivo === "" && errRecurrencia === "";
+ return errNombre === "" && errCategoria === "" && errRecurrencia === "";
 }
 
 /* Renderizado de la lista, filtrada por el buscador */
