@@ -19,7 +19,7 @@ Aplicación web interactiva para registrar y seguir hábitos diarios, con una fr
 | **Tipografía principal** | Montserrat. H1: 2rem, H2: 1.5rem, H3: 1.125rem. |
 | **Tipografía secundaria** | Open Sans. Párrafos: 1rem (16px). |
 | **Repositorio GitHub** | https://github.com/users/mb1984-a/projects/1 |
-| **Despliegue Vercel** | [URL de la aplicación en Vercel] |
+| **Despliegue Vercel** | https://habitovital.vercel.app/ |
 
 ### Bocetos
 
